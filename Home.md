@@ -51,7 +51,7 @@ Analyze (Analyst - 分析師):
 
 Conclude (Director - 總監):
 
-Update Backlog: 編輯 V6.2/exp/Sell_Model_Lab/01_Backlog_and_Insights/experiment_queue.md。將當前實驗標記為 Done。如果結果顯示需要立即進行下一步，請將任何新的後續實驗 (Follow-up experiments) 追加到 Queue 的頂端。
+Update Backlog: 編輯 V6.2/exp/Sell_Model_Lab/01_Backlog_and_Insights/experiment_queue.md。將當前實驗標記為 Done。如果結果顯示需要立即進行下一步，請將任何新的後續實驗 (Follow-up experiments) 追加到 Queue 的頂端，如果沒有，嘗試追加一個新的實驗到 Queue。
 
 Update Knowledge Base: 編輯 V6.2/exp/Sell_Model_Lab/01_Backlog_and_Insights/global_learning_log.md。記錄從這次實驗中學到的關鍵 "Lesson Learned" (例如 "Feature X caused overfitting", "Strategy Y improved precision by 5%") 以確保持續學習。
 ```
